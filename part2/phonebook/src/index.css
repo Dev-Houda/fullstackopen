@@ -1,0 +1,18 @@
+.message {
+  color: green;
+  border: 2px solid green;
+}
+
+.error {
+  color: red;
+  border: 2px solid red;
+}
+
+.error,
+.message {
+  background-color: rgb(199, 199, 199);
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
